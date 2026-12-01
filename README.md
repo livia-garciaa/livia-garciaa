@@ -57,17 +57,15 @@ Cada projeto é uma nova descoberta. Obrigada por visitar este pequeno universo.
 </div>
 ---
 
+---
+
 ## ✦ TRANSMISSION FROM LIMEN
 
 <div align="center">
 
-<img src="limen-starfield.gif" width="100%" alt="Campo estelar animado">
-
-<br>
-
-<img src="limen-spacecraft.gif" width="180" alt="Nave espacial LIMEN">
-
-<img src="limen-orbit.gif" width="100%" alt="Planeta em órbita">
+<img src="LIMEN-cosmic-transmission-rocket-only.gif"
+     width="100%"
+     alt="LIMEN Cosmic Transmission">
 
 <br>
 
@@ -76,6 +74,5 @@ Cada projeto é uma nova descoberta. Obrigada por visitar este pequeno universo.
 **LIMEN UNIVERSE · COSMIC EXPLORATION**
 
 </div>
-
 
 
