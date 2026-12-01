@@ -63,7 +63,7 @@ Cada projeto é uma nova descoberta. Obrigada por visitar este pequeno universo.
 
 <div align="center">
 
-<img src="LIMEN-cosmic-transmission-rocket-only.gif"
+<img src="LIMEN-cosmic-transmission-rocket-only.gif.gif"
      width="100%"
      alt="LIMEN Cosmic Transmission">
 
